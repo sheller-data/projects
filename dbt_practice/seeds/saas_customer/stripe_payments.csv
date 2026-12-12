@@ -1,0 +1,26 @@
+payment_id,stripe_customer_id,customer_email,amount_usd,status,paid_at,_loaded_at
+pay_001,cus_BS1,billing@brightsmiles.com,1200,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_002,cus_BS1,billing@brightsmiles.com,1200,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_003,cus_WF2,ap@wasatchfamilydental.com,2700,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_004,cus_WF2,ap@wasatchfamilydental.com,2700,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_005,cus_PT3,finance@peachtreedental.com,3100,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_006,cus_PT3,finance@peachtreedental.com,3100,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_007,cus_SP5,billing@summitpeds.com,450,refunded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_008,cus_SP5,billing@summitpeds.com,450,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_009,cus_CC6,ap@cobbdentalcare.com,1100,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_010,cus_CC6,ap@cobbdentalcare.com,1100,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_011,cus_LD7,accounts@lakesidedentalarts.com,1300,failed,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_012,cus_LD7,accounts@lakesidedentalarts.com,1300,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_013,cus_RR8,billing@redrockdental.com,500,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_014,cus_RR8,billing@redrockdental.com,500,failed,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_015,cus_MS9,office@magnoliasmiles.com,1000,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_016,cus_MS9,office@magnoliasmiles.com,1000,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_017,cus_CV10,billing@canyonviewdental.com,2200,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_018,cus_CV10,billing@canyonviewdental.com,2200,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_019,cus_HD11,hello@harmonydentalco.com,1050,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_020,cus_HD11,hello@harmonydentalco.com,1050,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_021,cus_SD12,ap@savannahdentalstudio.com,1150,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_022,cus_SD12,ap@savannahdentalstudio.com,1150,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_023,cus_PD13,billing@pioneerdentalpartners.com,2600,succeeded,2026-10-03 09:15:00,2026-12-01 06:00:00
+pay_024,cus_PD13,billing@pioneerdentalpartners.com,2600,succeeded,2026-11-03 09:15:00,2026-12-01 06:00:00
+pay_025,cus_AO4,office@alpineortho.com,900,succeeded,2026-06-03 09:15:00,2026-12-01 06:00:00

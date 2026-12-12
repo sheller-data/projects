@@ -32,3 +32,10 @@ models:
   dbt_practice:
     staging:
       +materialized: view
+    saas_customer:
+      staging:
+        +materialized: view
+      intermediate:
+        +materialized: view
+      marts:
+        +materialized: table

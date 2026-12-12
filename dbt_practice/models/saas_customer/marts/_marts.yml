@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: dim_customer
+    description: One row per practice (customer). The anchor for Customer Profile.
+    columns:
+      - name: customer_key
+        description: Stable surrogate key derived from the surviving Salesforce account.
+        data_tests: [unique, not_null]
+      - name: customer_name
+        data_tests: [not_null]
+  - name: fct_subscriptions
+    description: Maxio subscriptions tied to a customer.
+    columns:
+      - name: subscription_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: mrr_usd
+        data_tests: [non_negative]
+  - name: fct_payments
+    description: Stripe payments tied to a customer.
+    columns:
+      - name: payment_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+  - name: identity_review_queue
+    description: Source records that could not be matched to a customer; reviewed by a human.
+    columns:
+      - name: identity_id
+        data_tests: [unique, not_null]
+  - name: customer_profile
+    description: One row per customer with subscription, billing, support, and sales context.
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: customer_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['active', 'churned', 'no_subscription']
+      - name: current_mrr_usd
+        description: Sum of MRR across active subscriptions.
+        data_tests: [non_negative]

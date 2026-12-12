@@ -1,0 +1,24 @@
+version: 2
+
+# In this practice project the "raw" tables are dbt seeds loaded into the target schema.
+# In production these would be tables landed by Fivetran/Airbyte, and `schema` would point at the raw schema.
+sources:
+  - name: raw
+    schema: "{{ target.schema }}"
+    loaded_at_field: "cast(_loaded_at as timestamp)"
+    freshness:
+      warn_after: {count: 2, period: day}
+      error_after: {count: 7, period: day}
+    tables:
+      - name: sf_accounts
+        description: Salesforce accounts (one row per account; contains duplicates).
+      - name: maxio_subscriptions
+        description: Maxio subscriptions with customer fields denormalized.
+      - name: stripe_payments
+        description: Stripe payment attempts.
+      - name: support_tickets
+        description: Support tickets keyed by requester email.
+      - name: gong_calls
+        description: Gong calls keyed only by a free-text account name.
+      - name: id_crosswalk
+        description: Manually maintained ID mapping between Salesforce, Maxio and Stripe.

@@ -1,0 +1,15 @@
+subscription_id,maxio_customer_id,customer_name,billing_email,plan_name,mrr_usd,status,start_date,cancel_date,_loaded_at
+S-1001,MX-501,Bright Smiles Dental,billing@brightsmiles.com,Pro,1200,active,2023-03-01,,2026-12-01 06:00:00
+S-1002,MX-502,Wasatch Family Dentistry,ap@wasatchfamilydental.com,Enterprise,2400,active,2023-06-01,,2026-12-01 06:00:00
+S-1003,MX-503,Peachtree Dental Group,finance@peachtreedental.com,Enterprise,3100,active,2023-08-15,,2026-12-01 06:00:00
+S-1004,MX-504,Alpine Orthodontics,office@alpineortho.com,Pro,900,canceled,2023-10-01,2026-06-30,2026-12-01 06:00:00
+S-1005,MX-505,Summit Pediatric Dental,billing@summitpeds.com,Starter,450,active,2024-02-01,,2026-12-01 06:00:00
+S-1006,MX-506,Cobb Dental Care,ap@cobbdentalcare.com,Pro,1100,active,2024-04-01,,2026-12-01 06:00:00
+S-1007,MX-507,Lakeside Dental Arts,accounts@lakesidedentalarts.com,Pro,1300,active,2024-05-01,,2026-12-01 06:00:00
+S-1008,MX-508,Redrock Dental,billing@redrockdental.com,Starter,500,active,2024-07-15,,2026-12-01 06:00:00
+S-1009,MX-509,Magnolia Smiles,office@magnoliasmiles.com,Pro,1000,active,2024-09-01,,2026-12-01 06:00:00
+S-1010,MX-510,Canyon View Dental,billing@canyonviewdental.com,Enterprise,2200,active,2024-11-01,,2026-12-01 06:00:00
+S-1011,MX-511,Harmony Dental Co,hello@harmonydentalco.com,Pro,1050,active,2025-01-10,,2026-12-01 06:00:00
+S-1012,MX-502,Wasatch Family Dentistry,ap@wasatchfamilydental.com,Enterprise Add-on,300,active,2025-04-01,,2026-12-01 06:00:00
+S-1013,MX-512,Savannah Dental Studio,ap@savannahdentalstudio.com,Pro,1150,active,2025-03-15,,2026-12-01 06:00:00
+S-1014,MX-513,Pioneer Dental Partners,billing@pioneerdentalpartners.com,Enterprise,2600,active,2025-06-01,,2026-12-01 06:00:00

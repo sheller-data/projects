@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: stg_sf_accounts
+    description: Cleaned Salesforce accounts with normalized name and domain.
+    columns:
+      - name: sf_account_id
+        data_tests: [unique, not_null]
+      - name: email_domain
+        data_tests: [not_null]
+  - name: stg_maxio_subscriptions
+    description: Cleaned Maxio subscriptions.
+    columns:
+      - name: subscription_id
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['active', 'canceled']
+      - name: mrr_usd
+        data_tests: [non_negative]
+  - name: stg_stripe_payments
+    description: Cleaned Stripe payment attempts.
+    columns:
+      - name: payment_id
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['succeeded', 'failed', 'refunded']
+      - name: amount_usd
+        data_tests: [non_negative]
+  - name: stg_support_tickets
+    columns:
+      - name: ticket_id
+        data_tests: [unique, not_null]
+  - name: stg_gong_calls
+    columns:
+      - name: call_id
+        data_tests: [unique, not_null]
+  - name: stg_id_crosswalk

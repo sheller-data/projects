@@ -1,0 +1,12 @@
+version: 2
+
+seeds:
+  - name: id_crosswalk
+    description: Manually maintained ID map. Bright Smiles' duplicate account (001A13) and Cobb (001A06) are intentionally missing.
+    columns:
+      - name: sf_account_id
+        data_tests: [unique, not_null]
+      - name: maxio_customer_id
+        data_tests: [unique]
+      - name: stripe_customer_id
+        data_tests: [unique]

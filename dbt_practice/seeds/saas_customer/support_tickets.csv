@@ -1,0 +1,11 @@
+ticket_id,requester_email,subject,status,created_at,_loaded_at
+T-9001,frontdesk@brightsmiles.com,Cannot print claim forms,closed,2026-09-14 10:02:00,2026-12-01 06:00:00
+T-9002,dr.lee@wasatchfamilydental.com,Imaging integration down,open,2026-11-28 15:40:00,2026-12-01 06:00:00
+T-9003,admin@peachtreedental.com,Add new provider,closed,2026-10-22 08:30:00,2026-12-01 06:00:00
+T-9004,admin@peachtreedental.com,Report export is slow,open,2026-11-30 11:12:00,2026-12-01 06:00:00
+T-9005,office@alpineortho.com,Cancellation data export,closed,2026-07-02 09:00:00,2026-12-01 06:00:00
+T-9006,billing@summitpeds.com,Refund question,closed,2026-10-10 13:20:00,2026-12-01 06:00:00
+T-9007,ap@cobbdentalcare.com,Invoice address change,open,2026-11-20 16:45:00,2026-12-01 06:00:00
+T-9008,sam.p1982@gmail.com,Login help,open,2026-11-25 19:05:00,2026-12-01 06:00:00
+T-9009,billing@canyonviewdental.com,Update payment method,closed,2026-11-05 10:10:00,2026-12-01 06:00:00
+T-9010,hello@harmonydentalco.com,Onboarding question,closed,2026-10-18 14:00:00,2026-12-01 06:00:00

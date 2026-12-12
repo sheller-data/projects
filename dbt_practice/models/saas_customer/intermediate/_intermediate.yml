@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: int_customer_survivors
+    description: One surviving Salesforce account per email domain; the basis of the customer key.
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: email_domain
+        data_tests: [unique, not_null]
+  - name: int_sf_account_map
+    columns:
+      - name: sf_account_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests: [not_null]
+  - name: int_customer_identity_map
+    description: Every source record/ID mapped to a customer_key, with the match rule used.
+    columns:
+      - name: identity_id
+        data_tests: [unique, not_null]
+      - name: match_rule
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['sf_domain_dedup', 'crosswalk', 'email_domain', 'normalized_name', 'unmatched']
